@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#190f2e">
+<title>Our Love Story ♥</title>
+<style>
+:root{--pink:#ffb8df;--rose:#ff6db5;--lilac:#c9a8ff;--gold:#ffe6b7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:#fff;font-family:"Noto Serif SC","Songti SC",serif;background:radial-gradient(ellipse at 50% 30%,#4b286c 0%,#211533 48%,#100d20 100%);min-height:100vh;overflow-x:hidden}
+.stars,.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.star{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;opacity:.65;animation:twinkle 3s infinite ease-in-out}
+@keyframes twinkle{50%{opacity:.15;transform:scale(.5)}}
+.fall{position:absolute;top:-10vh;color:#ffb9dc;opacity:.75;animation:fall linear infinite;text-shadow:0 0 12px #ff72c2}
+@keyframes fall{to{transform:translate3d(35px,115vh,0) rotate(360deg);opacity:0}}
+main{position:relative;z-index:1;max-width:850px;margin:auto;padding:48px 20px 70px;text-align:center}
+.eyebrow{letter-spacing:.35em;text-transform:uppercase;color:#f6c8e7;font:12px Arial,sans-serif}
+h1{font-weight:400;font-size:clamp(38px,8vw,68px);letter-spacing:.06em;margin:14px 0 8px;text-shadow:0 0 24px #ff8acb}
+.subtitle{color:#f2d8f0;letter-spacing:.18em;font-size:14px}
+.tree-wrap{width:min(100%,480px);margin:12px auto 0;filter:drop-shadow(0 0 24px #e58bff66)}
+.tree{width:100%;height:auto;overflow:visible}
+.glow{animation:pulse 4s ease-in-out infinite;transform-origin:center}
+@keyframes pulse{50%{opacity:.65;filter:drop-shadow(0 0 15px #ff83c9)}}
+.counter{margin:5px auto 0;padding:22px 18px;border:1px solid #ffffff35;border-radius:22px;background:#ffffff0d;backdrop-filter:blur(8px);max-width:570px;box-shadow:0 12px 40px #09051355}
+.counter-label{font-size:14px;color:#f4cce7;letter-spacing:.2em}
+.days{font:clamp(42px,10vw,64px) Georgia,serif;color:#ffe0f1;text-shadow:0 0 18px #ff7fc2;margin:7px 0}
+.date{font:13px Arial,sans-serif;color:#e8d7f1;letter-spacing:.12em}
+.section{margin:60px auto 0;max-width:700px}
+.section h2{font-weight:400;color:#ffd5ec;letter-spacing:.2em;font-size:24px;margin-bottom:8px}
+.rule{width:54px;height:1px;background:linear-gradient(90deg,transparent,#ffc5e6,transparent);margin:16px auto 26px}
+.letter{white-space:pre-line;text-align:left;line-height:2.15;font-size:15px;color:#f8eaf5;padding:28px clamp(18px,5vw,42px);border:1px solid #ffffff24;border-radius:20px;background:linear-gradient(145deg,#ffffff12,#ffffff06);box-shadow:0 15px 50px #09051344}
+.letter strong{display:block;text-align:center;color:#ffd4eb;font-size:19px;font-weight:400;margin-bottom:20px}
+.signature{text-align:center;color:#ffd2e9;margin-top:25px;letter-spacing:.12em}
+footer{margin-top:55px;color:#d8b8da;font-size:12px;letter-spacing:.12em}
+.music{position:fixed;right:16px;bottom:16px;z-index:5;border:1px solid #ffffff55;border-radius:999px;background:#44265ecc;color:white;padding:11px 15px;font-size:13px;backdrop-filter:blur(8px);cursor:pointer}
+.music:active{transform:scale(.97)}
+@media(max-width:480px){main{padding-top:35px}.section{margin-top:45px}.letter{font-size:14px;line-height:2}}
+</style>
+</head>
+<body>
+<div class="stars" id="stars"></div><div class="hearts" id="hearts"></div>
+<main>
+  <div class="eyebrow">A little universe, just for us</div>
+  <h1>Our Love Story <span style="color:#ffb5dc">♥</span></h1>
+  <div class="subtitle">从遇见你的那天起，平凡的日子也有了光</div>
+
+  <div class="tree-wrap">
+  <svg class="tree" viewBox="0 0 500 430" role="img" aria-label="一棵开满爱心的梦幻爱情树">
+    <defs>
+      <radialGradient id="crown"><stop stop-color="#ffd7ef" stop-opacity=".95"/><stop offset=".55" stop-color="#e78bd1" stop-opacity=".65"/><stop offset="1" stop-color="#a86ad9" stop-opacity=".08"/></radialGradient>
+      <linearGradient id="trunk" x2="1"><stop stop-color="#8d527e"/><stop offset=".5" stop-color="#f4c2d9"/><stop offset="1" stop-color="#805078"/></linearGradient>
+      <filter id="blur"><feGaussianBlur stdDeviation="9"/></filter>
+    </defs>
+    <ellipse cx="250" cy="390" rx="150" ry="16" fill="#d98acb" opacity=".18" filter="url(#blur)"/>
+    <g class="glow">
+      <circle cx="250" cy="165" r="150" fill="url(#crown)"/>
+      <g fill="none" stroke="#eab5d8" stroke-width="9" stroke-linecap="round">
+        <path d="M250 382 C244 310 258 265 250 205 C244 165 215 140 190 117"/>
+        <path d="M250 250 C215 235 180 207 150 175"/>
+        <path d="M251 240 C290 213 315 185 341 150"/>
+        <path d="M248 290 C210 275 180 267 130 250"/>
+        <path d="M253 300 C300 274 333 260 375 225"/>
+        <path d="M247 207 C230 180 230 150 237 118"/>
+        <path d="M262 220 C283 180 286 140 280 105"/>
+      </g>
+      <path d="M250 382 C244 310 258 265 250 205 C244 165 215 140 190 117" fill="none" stroke="url(#trunk)" stroke-width="18" stroke-linecap="round"/>
+      <path d="M250 250 C215 235 180 207 150 175 M251 240 C290 213 315 185 341 150 M248 290 C210 275 180 267 130 250 M253 300 C300 274 333 260 375 225 M247 207 C230 180 230 150 237 118 M262 220 C283 180 286 140 280 105" fill="none" stroke="#f2c3df" stroke-width="7" stroke-linecap="round"/>
+      <g fill="#ffb4dc" stroke="#ffe5f4" stroke-width="1.5">
+        <path d="M128 120 C110 98 78 119 128 159 C178 119 146 98 128 120Z"/>
+        <path d="M205 65 C190 48 165 65 205 98 C245 65 220 48 205 65Z"/>
+        <path d="M292 48 C277 31 252 48 292 81 C332 48 307 31 292 48Z"/>
+        <path d="M370 112 C355 95 330 112 370 145 C410 112 385 95 370 112Z"/>
+        <path d="M395 205 C382 190 360 205 395 234 C430 205 408 190 395 205Z"/>
+        <path d="M105 220 C92 205 70 220 105 249 C140 220 118 205 105 220Z"/>
+        <path d="M178 168 C166 155 146 168 178 194 C210 168 190 155 178 168Z"/>
+        <path d="M320 166 C308 153 288 166 320 192 C352 166 332 153 320 166Z"/>
+        <path d="M260 122 C248 109 228 122 260 148 C292 122 272 109 260 122Z"/>
+        <path d="M250 270 C239 258 220 270 250 294 C280 270 261 258 250 270Z"/>
+      </g>
+      <g fill="#fff0a8">
+        <circle cx="150" cy="90" r="4"/><circle cx="330" cy="85" r="3"/><circle cx="90" cy="180" r="3"/><circle cx="420" cy="160" r="4"/><circle cx="215" cy="210" r="3"/><circle cx="350" cy="270" r="3"/>
+      </g>
+    </g>
+    <path d="M250 380 Q220 398 190 390 M250 380 Q280 398 310 390" fill="none" stroke="#c68ab5" stroke-width="5" stroke-linecap="round"/>
+  </svg>
+  </div>
+
+  <div class="counter">
+    <div class="counter-label">我们已经相爱</div>
+    <div class="days"><span id="days">—</span> <span style="font-size:20px">天</span></div>
+    <div class="date">SINCE JUNE 04, 2026 · 2026年6月4日</div>
+  </div>
+
+  <section class="section">
+    <h2>致我生命中最特别的你</h2><div class="rule"></div>
+    <article class="letter"><strong>亲爱的：</strong>
+从2026年6月4日开始，我们的故事有了一个特别的开始。
+
+也许在遇见你之前，我从来没有想过，生活中会出现一个让我如此在意、如此牵挂的人。直到遇见你，我才慢慢明白，原来真正喜欢一个人，是会不自觉地把她放进自己的未来里，是无论走到哪里，心里都会留着一个属于她的位置。
+
+我始终相信，两个人只要真心想在一起，就应该勇敢地朝着彼此走去。感情从来不是一件容易的事情，我们可能会有争吵，会有误会，也可能会因为生活、距离和现实而感到疲惫。但我希望，无论遇到什么，我们都不要轻易放开彼此的手。
+
+我不敢向你保证未来一定没有风雨，但我愿意告诉你，只要你愿意，我就愿意陪你一起面对。开心的时候，我想第一个与你分享；难过的时候，我希望成为那个可以让你依靠的人。你不需要时时刻刻都很坚强，在我面前，你可以做最真实的自己。
+
+我想要的爱情，不是每天都有轰轰烈烈的惊喜，也不是时时刻刻都要黏在一起。而是在忙碌的一天结束之后，还会惦记着对方；是在平凡的生活里，依然愿意为彼此留出时间；是在经历了许多事情之后，依旧觉得身边的这个人值得珍惜。
+
+我希望我们可以一起去很多地方，看不同的风景，吃很多好吃的东西，留下属于我们的回忆。也希望很多年以后，当我们再回头看今天，会发现那些曾经觉得平凡的小事，原来都是最珍贵的幸福。
+
+其实，我想要的并不复杂。
+
+我想要一个有你的未来，一个可以和你分享生活的人，一个无论经历多少岁月，依然愿意牵着手往前走的人。
+
+如果说相遇是一种缘分，那么相爱就是彼此的选择。而我希望，在未来无数个日子里，我们依然会一次又一次地选择对方。
+
+你要知道，爱不是一时的新鲜感，而是新鲜感褪去之后，依然愿意坚定地留在彼此身边。
+
+从2026年6月4日开始，我们拥有了属于自己的故事。
+
+往后的日子还很长，我想陪你慢慢写下去。不必着急，不必完美，只要故事的另一位主角一直是你，我就觉得很幸福。
+
+愿我们的爱情像这棵树一样，经历四季，依然生根；历经风雨，依然茂盛。春天有花，夏天有荫，秋天有果，冬天有温暖。
+
+<strong>谢谢你出现在我的生命里。</strong>
+<div class="signature">往后余生，愿我有幸参与你的每一个明天，<br>也愿你永远是我故事里最特别的那个人。<br><br>♥ 2026年6月4日 · 我们的故事，未完待续…… ♥</div>
+    </article>
+  </section>
+  <footer>MADE WITH LOVE · FOREVER & ALWAYS</footer>
+</main>
+<button class="music" id="musicBtn" type="button">♫ 开启浪漫音乐</button>
+<script>
+const start = new Date(2026,5,4);
+function updateDays(){
+  const now=new Date(); const today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+  document.getElementById('days').textContent=Math.max(0,Math.floor((today-start)/86400000)+1);
+}
+updateDays();setInterval(updateDays,60000);
+const stars=document.getElementById('stars');
+for(let i=0;i<85;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*4+'s';s.style.opacity=(.2+Math.random()*.7);stars.appendChild(s)}
+const hearts=document.getElementById('hearts');
+for(let i=0;i<18;i++){const h=document.createElement('span');h.className='fall';h.textContent=['♥','♡','✧'][i%3];h.style.left=Math.random()*100+'%';h.style.animationDuration=(10+Math.random()*13)+'s';h.style.animationDelay=(-Math.random()*20)+'s';h.style.fontSize=(10+Math.random()*16)+'px';hearts.appendChild(h)}
+// A tiny original synthesized melody; audio begins only after the visitor taps the button.
+let audioCtx=null, timer=null, playing=false, noteIndex=0;
+const notes=[523.25,659.25,783.99,659.25,587.33,659.25,698.46,587.33,523.25,587.33,659.25,523.25];
+function playNote(){
+ if(!playing||!audioCtx)return;
+ const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();
+ osc.type='sine';osc.frequency.value=notes[noteIndex++%notes.length];
+ gain.gain.setValueAtTime(.0001,audioCtx.currentTime);
+ gain.gain.exponentialRampToValueAtTime(.045,audioCtx.currentTime+.08);
+ gain.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.8);
+ osc.connect(gain);gain.connect(audioCtx.destination);osc.start();osc.stop(audioCtx.currentTime+.85);
+}
+document.getElementById('musicBtn').addEventListener('click',async()=>{
+ const btn=document.getElementById('musicBtn');
+ if(!audioCtx)audioCtx=new (window.AudioContext||window.webkitAudioContext)();
+ if(audioCtx.state==='suspended')await audioCtx.resume();
+ playing=!playing;
+ if(playing){playNote();timer=setInterval(playNote,900);btn.textContent='♫ 暂停浪漫音乐'}
+ else{clearInterval(timer);btn.textContent='♫ 开启浪漫音乐'}
+});
+</script>
+</body>
+</html>
